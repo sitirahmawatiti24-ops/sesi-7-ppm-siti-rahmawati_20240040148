@@ -108,29 +108,25 @@ flutter test
 ## Screenshot
 
 ### Beranda (sebelum tugas dicentang)
-![Beranda sebelum](screenshots/01_beranda_sebelum.png)
+<img width="977" height="816" alt="Screenshot 2026-11-29 064943" src="https://github.com/user-attachments/assets/08bab658-5488-4066-a7e8-4f58d0182319" />
 
 ### Beranda (sesudah tugas dicentang)
-![Beranda sesudah](screenshots/02_beranda_sesudah.png)
+<img width="973" height="812" alt="Screenshot 2026-11-29 065023" src="https://github.com/user-attachments/assets/bf5fc4eb-8b8f-4cfd-ad53-8d66aa8505c7" />
 
 ### Jadwal
-![Jadwal](screenshots/03_jadwal.png)
+<img width="977" height="808" alt="Screenshot 2026-11-29 065040" src="https://github.com/user-attachments/assets/f0238358-345a-4521-8a08-6f1409e65b47" />
 
 ### Tugas
-![Tugas](screenshots/04_tugas.png)
+<img width="981" height="808" alt="Screenshot 2026-11-29 065058" src="https://github.com/user-attachments/assets/ef5d6c47-9fe6-4ac0-b827-b3accfbaa8db" />
 
 ### Pengumuman
-![Pengumuman](screenshots/05_pengumuman.png)
+<img width="983" height="815" alt="Screenshot 2026-11-29 065109" src="https://github.com/user-attachments/assets/d5ec1b11-582c-4622-beac-7acb54f9eede" />
 
 ### Hasil `flutter test`
-![flutter test](screenshots/06_flutter_test.png)
+<img width="668" height="217" alt="Screenshot 2026-11-29 065145" src="https://github.com/user-attachments/assets/693f85ae-20d2-4fc4-b1f6-9470edcbc8b7" />
 
-## Catatan
-
-- Data berasal dari `CampusService` (data contoh dengan jeda 800 ms), bukan server sungguhan. Tanggal tenggat tugas dan tanggal pengumuman dihitung relatif terhadap hari ini.
-- Status centang tugas disimpan di memori, jadi kembali ke awal saat aplikasi dimulai ulang.
 
 ## Pembuat
 
-Nama: ____________________  
-NIM: ____________________
+Nama: Siti Rahmawati 
+NIM: 20240040148
